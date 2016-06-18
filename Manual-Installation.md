@@ -1,4 +1,6 @@
-Install PostgreSQL (https://www.postgresql.org/)
+## Requirements
+ PostgreSQL (https://www.postgresql.org/)
+
 
 ##  Import the database:
 
